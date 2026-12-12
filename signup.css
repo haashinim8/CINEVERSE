@@ -1,0 +1,253 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0B0B0F;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+
+.signup-navbar {
+    background: #17171F;
+    padding: 20px 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: slideDown 0.8s ease;
+}
+
+.logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 38px;
+}
+
+.logo a {
+    color: #E50914;
+    text-decoration: none;
+}
+
+.back-home {
+    color: #C4C4C4;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-home:hover {
+    color: #E50914;
+}
+
+/* SIGNUP CONTAINER */
+
+.signup-container {
+    min-height: calc(100vh - 140px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* SIGNUP BOX */
+
+.signup-box {
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    background: #17171F;
+    border: 1px solid #292933;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    animation: fadeUp 0.9s ease;
+}
+
+.signup-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(229,9,20,0.12);
+    border: 1px solid #E50914;
+    border-radius: 50%;
+    color: #E50914;
+    font-size: 23px;
+}
+
+.signup-box h2 {
+    text-align: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 38px;
+}
+
+.signup-box h2 span {
+    color: #E50914;
+}
+
+.signup-subtitle {
+    text-align: center;
+    color: #A1A1AA;
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 8px 0 25px;
+}
+
+/* INPUTS */
+
+.input-group {
+    margin-bottom: 17px;
+}
+
+.input-group label {
+    display: block;
+    color: #D1D1D1;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.input-field {
+    display: flex;
+    align-items: center;
+    background: #25252F;
+    border: 1px solid #393943;
+    border-radius: 6px;
+    padding: 12px 14px;
+    transition: 0.3s;
+}
+
+.input-field:focus-within {
+    border-color: #E50914;
+}
+
+.input-field i {
+    color: #E50914;
+    margin-right: 12px;
+}
+
+.input-field input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+}
+
+.input-field input::placeholder {
+    color: #777780;
+}
+
+/* TERMS */
+
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #A1A1AA;
+    font-size: 11px;
+    margin: 20px 0;
+}
+
+.terms input {
+    accent-color: #E50914;
+}
+
+/* BUTTON */
+
+.signup-btn {
+    width: 100%;
+    padding: 14px;
+    background: #E50914;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.signup-btn i {
+    margin-left: 8px;
+}
+
+.signup-btn:hover {
+    background: #B80710;
+    transform: translateY(-3px);
+}
+
+/* LOGIN LINK */
+
+.login-text {
+    text-align: center;
+    color: #A1A1AA;
+    font-size: 12px;
+    margin-top: 22px;
+}
+
+.login-text a {
+    color: #E50914;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777780;
+    font-size: 11px;
+    border-top: 1px solid #292933;
+}
+
+/* ANIMATIONS */
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 500px) {
+    .signup-navbar {
+        padding: 18px 20px;
+    }
+
+    .logo {
+        font-size: 30px;
+    }
+
+    .back-home {
+        font-size: 12px;
+    }
+
+    .signup-box {
+        padding: 25px 20px;
+    }
+}

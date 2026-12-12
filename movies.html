@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CINEVERSE | Movies</title>
+
+    <link rel="stylesheet" href="./movies.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="left-nav">
+            <h1 class="logo">
+                <a href="index.html">CINEVERSE</a>
+            </h1>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search movies...">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a class="active" href="movies.html">MOVIES</a></li>
+                <li><a href="series.html">SERIES</a></li>
+                <li><a href="categories.html">CATEGORIES</a></li>
+                <li><a href="newreleases.html">NEW RELEASES</a></li>
+                <li><a href="login.html"><i class="fa-solid fa-user"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- MOVIES BANNER -->
+    <section class="movies-banner">
+        <div class="banner-content">
+            <p class="banner-tag">YOUR MOVIE DESTINATION</p>
+
+            <h1>DISCOVER<br>YOUR NEXT MOVIE</h1>
+
+            <p>
+                From unforgettable adventures to thrilling mysteries,
+                explore a world of stories waiting to be watched.
+            </p>
+
+            <a href="#all-movies" class="explore-btn">
+                Explore Collection <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+
+    <!-- GENRE NAVIGATION -->
+    <section class="genre-filter">
+        <h2>Explore Genres</h2>
+
+        <div class="genre-links">
+            <a class="selected" href="#all-movies">All Movies</a>
+            <a href="#action">Action</a>
+            <a href="#romance">Romance</a>
+            <a href="#thriller">Thriller</a>
+            <a href="#comedy">Comedy</a>
+            <a href="#scifi">Sci-Fi</a>
+        </div>
+    </section>
+
+
+    <!-- FEATURED MOVIE -->
+    <section class="featured-movie">
+        <div class="featured-image"></div>
+
+        <div class="featured-content">
+            <p class="featured-tag">EDITOR'S PICK</p>
+
+            <h2>THE LAST<br>FRONTIER</h2>
+
+            <div class="featured-info">
+                <span>2026</span>
+                <span>Adventure</span>
+                <span>2h 10m</span>
+                <span class="rating">★ 9.1</span>
+            </div>
+
+            <p>
+                Beyond the edge of the known world lies a journey
+                that will challenge everything they believe in.
+                Discover a story of courage, mystery and survival.
+            </p>
+
+            <a href="#all-movies" class="featured-btn">
+                <i class="fa-solid fa-play"></i> Explore Movies
+            </a>
+        </div>
+    </section>
+
+
+    <!-- ALL MOVIES -->
+    <section class="all-movies" id="all-movies">
+
+        <div class="section-heading">
+            <h2>All <span>Movies</span></h2>
+            <p>Explore our movie collection</p>
+        </div>
+
+
+        <!-- ACTION MOVIES -->
+        <div class="movie-category" id="action">
+            <h3>Action Movies</h3>
+
+            <div class="movie-row">
+
+                <div class="movie-card">
+                    <img src="./images/img1.jpg" alt="Midnight City">
+                    <div class="movie-info">
+                        <h4>Midnight City</h4>
+                        <p>2026 | Action</p>
+                        <span>★ 8.9</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img2.jpg" alt="Beyond Earth">
+                    <div class="movie-info">
+                        <h4>Beyond Earth</h4>
+                        <p>2025 | Adventure</p>
+                        <span>★ 8.5</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img7.jpg" alt="Wild Escape">
+                    <div class="movie-info">
+                        <h4>Wild Escape</h4>
+                        <p>2024 | Action</p>
+                        <span>★ 8.7</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img5.jpg" alt="Final Destination">
+                    <div class="movie-info">
+                        <h4>Final Destination</h4>
+                        <p>2025 | Action</p>
+                        <span>★ 8.6</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img6.jpg" alt="Into the Unknown">
+                    <div class="movie-info">
+                        <h4>Into the Unknown</h4>
+                        <p>2026 | Adventure</p>
+                        <span>★ 8.8</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- ROMANCE MOVIES -->
+        <div class="movie-category" id="romance">
+            <h3>Romance Movies</h3>
+
+            <div class="movie-row">
+
+                <div class="movie-card">
+                    <img src="./images/img3.jpg" alt="Golden Hour">
+                    <div class="movie-info">
+                        <h4>Golden Hour</h4>
+                        <p>2025 | Romance</p>
+                        <span>★ 8.8</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img6.jpg" alt="Deep Blue">
+                    <div class="movie-info">
+                        <h4>Deep Blue</h4>
+                        <p>2024 | Romance</p>
+                        <span>★ 8.3</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img2.jpg" alt="Paradise">
+                    <div class="movie-info">
+                        <h4>Lost Paradise</h4>
+                        <p>2025 | Romance</p>
+                        <span>★ 8.5</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img8.jpg" alt="Secret Garden">
+                    <div class="movie-info">
+                        <h4>Secret Garden</h4>
+                        <p>2024 | Romance</p>
+                        <span>★ 8.4</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img3.jpg" alt="Summer Memories">
+                    <div class="movie-info">
+                        <h4>Summer Memories</h4>
+                        <p>2026 | Romance</p>
+                        <span>★ 8.7</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- THRILLER MOVIES -->
+        <div class="movie-category" id="thriller">
+            <h3>Thriller Movies</h3>
+
+            <div class="movie-row">
+
+                <div class="movie-card">
+                    <img src="./images/img1.jpg" alt="Dark Horizon">
+                    <div class="movie-info">
+                        <h4>Dark Horizon</h4>
+                        <p>2026 | Thriller</p>
+                        <span>★ 9.0</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img8.jpg" alt="Hidden World">
+                    <div class="movie-info">
+                        <h4>The Hidden World</h4>
+                        <p>2025 | Mystery</p>
+                        <span>★ 8.6</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img3.jpg" alt="Lost Shadow">
+                    <div class="movie-info">
+                        <h4>Lost Shadow</h4>
+                        <p>2024 | Thriller</p>
+                        <span>★ 8.2</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img2.jpg" alt="The Unknown">
+                    <div class="movie-info">
+                        <h4>The Unknown</h4>
+                        <p>2025 | Mystery</p>
+                        <span>★ 8.7</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img7.jpg" alt="Silent Night">
+                    <div class="movie-info">
+                        <h4>Silent Night</h4>
+                        <p>2026 | Thriller</p>
+                        <span>★ 8.9</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- SCI-FI MOVIES -->
+        <div class="movie-category" id="scifi">
+            <h3>Sci-Fi Movies</h3>
+
+            <div class="movie-row">
+
+                <div class="movie-card">
+                    <img src="./images/img1.jpg" alt="Beyond Space">
+                    <div class="movie-info">
+                        <h4>Beyond Space</h4>
+                        <p>2026 | Sci-Fi</p>
+                        <span>★ 9.2</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img5.jpg" alt="New World">
+                    <div class="movie-info">
+                        <h4>New World</h4>
+                        <p>2025 | Sci-Fi</p>
+                        <span>★ 8.8</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img6.jpg" alt="Deep Universe">
+                    <div class="movie-info">
+                        <h4>Deep Universe</h4>
+                        <p>2024 | Sci-Fi</p>
+                        <span>★ 8.5</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img7.jpg" alt="Unknown Planet">
+                    <div class="movie-info">
+                        <h4>Unknown Planet</h4>
+                        <p>2025 | Sci-Fi</p>
+                        <span>★ 8.6</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="./images/img2.jpg" alt="Beyond Tomorrow">
+                    <div class="movie-info">
+                        <h4>Beyond Tomorrow</h4>
+                        <p>2026 | Sci-Fi</p>
+                        <span>★ 8.9</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>CINEVERSE</h2>
+        <p>Your Universe of Entertainment.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="movies.html">Movies</a>
+            <a href="series.html">Series</a>
+            <a href="categories.html">Categories</a>
+            <a href="newreleases.html">New Releases</a>
+        </div>
+
+        <div class="social-icons">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+            <i class="fa-brands fa-youtube"></i>
+        </div>
+
+        <p class="copyright">© 2026 CINEVERSE. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
